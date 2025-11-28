@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dcterms="http://purl.org/dc/terms/">
+  <channel>
+    <title>Example MRSS</title>
+    <link>https://www.jasa3djakarta.com/img/blog/jasa3danimasi.mp4</link>
+    <description>MRSS Example</description>
+    <item xmlns:media="http://search.yahoo.com/mrss/" xmlns:dcterms="http://purl.org/dc/terms/">
+      <link>https://www.jasa3djakarta.com/img/blog/jasa3danimasi.mp4</link>
+      <media:content url="https://www.jasa3djakarta.com/img/blog/jasa3danimasi.mp4" fileSize="405321"
+                        type="video/x-flv" height="240" width="320" duration="120" medium="video" isDefault="true">
+        <media:player url="https://www.jasa3djakarta.com/img/blog/jasa3danimasi.mp4/shows/example/video.swf?flash_params" />
+        <media:title>Grilling Steaks for Summer</media:title>
+        <media:description>Get perfectly done steaks every time</media:description>
+        <media:thumbnail url="https://www.jasa3djakarta.com/img/blog/video-rendering-animasi.png" height="120" width="160"/>
+        <media:price price="19.99" currency="EUR" />
+        <media:price type="subscription" />
+      </media:content>
+      <media:restriction relationship="allow" type="country">us ca</media:restriction>
+      <dcterms:valid xmlns:dcterms="http://purl.org/dc/terms/">end=2020-10-15T00:00+01:00; scheme=W3C-DTF</dcterms:valid>
+      <dcterms:type>live-video</dcterms:type>
+    </item>
+  </channel>
+</rss>

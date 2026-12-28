@@ -1,0 +1,207 @@
+:root{--ink:#23261f;--paper:#f7f5ef;--tint:#d8d0b8;--line:#c9c5b8;--blue:#3d4a35;--yellow:#3d4a35}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;line-height:1.65;color:var(--ink);background:var(--paper)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+h1,h2,h3{font-family:"Trebuchet MS","Segoe UI",sans-serif;line-height:1.15;margin:0 0 .7em}
+h1{font-size:clamp(1.8rem,4vw,2.8rem)}
+h2,.h2{font-size:clamp(1.6rem,3.5vw,2.4rem)}
+ul{padding-left:1.2em}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sr-only:focus{width:auto;height:auto;clip-path:none;background:var(--paper);padding:8px;z-index:30}
+
+/* Header */
+.banner{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.banner>.container{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 4vw}
+.brand{fill:var(--ink);display:inline-block}
+.desktop-nav ul{list-style:none;margin:0;padding:0}
+.desktop-nav .nav{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.desktop-nav a,.desktop-nav button{font:inherit;color:var(--ink);background:none;border:0;padding:6px 0;text-decoration:none;cursor:pointer}
+.menu-item-has-children{position:relative}
+.full-menu-wrapper{display:none;position:absolute;top:100%;left:0;width:240px;background:var(--paper);border:1px solid var(--line);padding:10px}
+.menu-item-has-children:hover .full-menu-wrapper,.menu-item-has-children:focus-within .full-menu-wrapper{display:block}
+.sub-menu a{display:flex;align-items:center;gap:10px}
+.menu-item-image img{width:48px;height:36px;object-fit:cover}
+.nav-toggle{display:none;background:none;border:0;padding:8px;cursor:pointer}
+.nav-toggle span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0}
+.mobile-navigation-wrapper{display:none;padding:8px 4vw;border-bottom:1px solid var(--line)}
+.mobile-navigation-wrapper ul{list-style:none;margin:0;padding:0}
+.mobile-navigation-wrapper a{display:block;padding:10px 0;color:var(--ink)}
+
+/* Hero */
+.wp-block-hero figure{margin:0}
+.block-hero__background{width:100%;height:min(75vh,640px);object-fit:cover}
+
+/* Kolom */
+.wp-block-anchour-columns{display:flex;flex-wrap:wrap;gap:32px;padding:56px max(4vw,calc((100% - 1180px)/2));align-items:center}
+.wp-block-anchour-columns>*{flex:1 1 300px;min-width:0}
+.items-start{align-items:flex-start}
+.has-khaki-300-background-color{background:var(--tint)}
+.wp-block-anchour-columns .wp-block-anchour-columns{padding:0}
+figure{margin:0}
+
+/* Tombol */
+.wp-block-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.wp-block-button__link,.gform_button{display:inline-block;background:var(--yellow);color:var(--ink);border:0;border-radius:4px;padding:12px 22px;font:600 1rem inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.is-style-underline .wp-block-button__link{background:none;padding:4px 0;border-bottom:3px solid var(--yellow);border-radius:0}
+
+/* Portofolio */
+.wp-block-anchour-projects{padding:56px max(4vw,calc((100% - 1180px)/2))}
+.wp-block-anchour-projects>.flex{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+.splide__list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px}
+.project-card a{text-decoration:none;color:var(--ink)}
+.wp-block-card__image-scaler img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.project-card h3{font-size:1.15rem;margin-top:12px}
+.splide__arrows{display:none}
+
+/* Tab */
+.tab-labels{display:flex;gap:8px;list-style:none;padding:0;border-bottom:2px solid var(--line)}
+.tab-label{display:block;padding:10px 16px;cursor:pointer;font-weight:600}
+.tab-label.active{box-shadow:inset 0 -4px var(--yellow)}
+.tab-panel{display:none}
+.tab-panel.active{display:block}
+.tabs-nav-accordion{display:none}
+
+/* Formulir */
+.gfield_label{display:block;font-weight:600;margin-bottom:6px}
+.gform-body input{width:100%;padding:11px;border:1px solid var(--line);border-radius:4px;font:inherit}
+.gform-footer{margin-top:12px}
+.has-text-align-center{text-align:center}
+.is-content-justification-center{justify-content:center}
+
+/* Footer */
+.contentinfo{background:var(--ink);color:#fff;padding:40px max(4vw,calc((100% - 1180px)/2))}
+.contentinfo a{color:#fff}
+.contentinfo .brand{fill:#fff}
+.contentinfo__grid,.contentinfo__copyright{display:flex;flex-wrap:wrap;gap:32px;margin-bottom:28px}
+.contentinfo__grid>*{flex:1 1 280px}
+.contentinfo ul{list-style:none;padding:0;margin:0}
+.contentinfo .wp-block-anchour-columns{padding:0;gap:20px}
+.contentinfo .wp-block-anchour-columns>*{flex-basis:140px}
+.nav-social-navigation,.nav-footer-utility-navigation{display:flex;flex-wrap:wrap;gap:16px}
+.nav-social-navigation .sr-only{position:static;width:auto;height:auto;clip-path:none}
+
+@media(max-width:860px){
+ [data-primary-navigation]{display:none}
+ .nav-toggle{display:block}
+ .mobile-navigation-wrapper.open{display:block}
+}
+
+/* Mendekati tata letak asli */
+body{font-family:"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3,.h2{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+.indented-heading span{display:block}
+.indented-heading .line-two{padding-left:2em}
+.wp-block-button__link,.gform_button{color:#fff;border-radius:0}
+.is-style-underline .wp-block-button__link{color:var(--ink)}
+.contentinfo,.contentinfo a{color:var(--paper)}
+
+/* Hero selebar layar */
+.block-hero__background{height:calc(100vh - 62px)}
+
+/* Slider portofolio */
+.splide__track{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:40px}
+.splide__list{display:flex;gap:28px}
+.splide__slide{flex:0 0 31%;scroll-snap-align:start}
+.wp-block-card__image-scaler img{aspect-ratio:3/4}
+.splide__arrows{display:flex;justify-content:space-between;margin-top:32px}
+.splide__arrow{width:48px;height:48px;border:1px solid var(--ink);border-radius:50%;background:none;cursor:pointer}
+.splide__arrow svg{display:none}
+.splide__arrow::after{content:"\2192";font-size:1.3rem;color:var(--ink)}
+.splide__arrow--prev::after{content:"\2190"}
+
+/* Grid 12 kolom sesuai class HTML */
+@media(min-width:861px){
+ .wp-block-anchour-columns{column-gap:0}
+ .wp-block-anchour-columns>*{padding:0 12px}
+ .wp-block-anchour-columns>.md\:w-2\/12{flex:0 0 16.6667%}
+ .wp-block-anchour-columns>.md\:w-4\/12{flex:0 0 33.3333%}
+ .wp-block-anchour-columns>.md\:w-5\/12{flex:0 0 41.6667%}
+ .wp-block-anchour-columns>.md\:w-6\/12{flex:0 0 50.0000%}
+ .wp-block-anchour-columns>.md\:w-7\/12{flex:0 0 58.3333%}
+ .wp-block-anchour-columns>.md\:w-9\/12{flex:0 0 75.0000%}
+ .wp-block-anchour-columns>.md\:w-12\/12{flex:0 0 100.0000%}
+ .wp-block-anchour-columns>.md\:offset-0\/12{margin-left:0.0000%}
+ .wp-block-anchour-columns>.md\:offset-1\/12{margin-left:8.3333%}
+ .wp-block-anchour-columns>.md\:offset-2\/12{margin-left:16.6667%}
+ .wp-block-anchour-columns>.md\:offset-3\/12{margin-left:25.0000%}
+ .wp-block-anchour-columns>.md\:offset-4\/12{margin-left:33.3333%}
+}
+@media(min-width:1024px){
+ .wp-block-anchour-columns{column-gap:0}
+ .wp-block-anchour-columns>*{padding:0 12px}
+ .wp-block-anchour-columns>.lg\:w-2\/12{flex:0 0 16.6667%}
+ .wp-block-anchour-columns>.lg\:w-4\/12{flex:0 0 33.3333%}
+ .wp-block-anchour-columns>.lg\:w-5\/12{flex:0 0 41.6667%}
+ .wp-block-anchour-columns>.lg\:w-6\/12{flex:0 0 50.0000%}
+ .wp-block-anchour-columns>.lg\:w-7\/12{flex:0 0 58.3333%}
+ .wp-block-anchour-columns>.lg\:w-9\/12{flex:0 0 75.0000%}
+ .wp-block-anchour-columns>.lg\:w-12\/12{flex:0 0 100.0000%}
+ .wp-block-anchour-columns>.lg\:offset-0\/12{margin-left:0.0000%}
+ .wp-block-anchour-columns>.lg\:offset-1\/12{margin-left:8.3333%}
+ .wp-block-anchour-columns>.lg\:offset-2\/12{margin-left:16.6667%}
+ .wp-block-anchour-columns>.lg\:offset-3\/12{margin-left:25.0000%}
+ .wp-block-anchour-columns>.lg\:offset-4\/12{margin-left:33.3333%}
+}
+@media(max-width:860px){
+ .splide__slide{flex-basis:80%}
+ .block-hero__background{height:65vh}
+}
+
+/* Penyempurnaan */
+h1,h2,h3,.h2{text-wrap:balance}
+p{max-width:65ch;margin:0 0 1em}
+.has-text-align-center{margin-left:auto;margin-right:auto}
+.wp-block-anchour-columns{row-gap:32px}
+.wp-block-image img{width:100%}
+.desktop-nav a:hover,.desktop-nav button:hover,.contentinfo a:hover{text-decoration:underline;text-underline-offset:5px}
+.full-menu-wrapper{box-shadow:0 12px 24px rgba(35,38,31,.12)}
+.sub-menu li+li{margin-top:8px}
+.wp-block-button__link:not(:hover){transition:filter .2s}
+.wp-block-button__link:hover,.gform_button:hover{filter:brightness(1.25)}
+.is-style-underline .wp-block-button__link:hover{filter:none;opacity:.7}
+.splide__arrow:hover{background:var(--tint)}
+.tab-label:hover{background:rgba(255,255,255,.4)}
+.wp-block-list li{margin-bottom:6px}
+.gform-body input:focus{border-color:var(--ink)}
+.gfield_required{font-size:.85em;font-weight:400;margin-left:6px}
+.brand{font:400 1.35rem Georgia,serif;color:var(--ink);text-decoration:none}
+.contentinfo .brand{color:var(--paper)}
+.brand .sr-only{position:static;width:auto;height:auto;clip-path:none}
+
+/* Ikon media sosial */
+.contentinfo .nav-social-navigation{gap:12px}
+.nav-social-navigation a{display:grid;place-items:center;width:42px;height:42px;border:1px solid currentColor;border-radius:50%;font-size:1.15rem}
+.nav-social-navigation a:hover{background:var(--paper);color:var(--ink);text-decoration:none}
+.nav-social-navigation .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* Footer rapi */
+.contentinfo{padding-top:56px;padding-bottom:28px;font-size:.95rem}
+.contentinfo a{text-decoration:none}
+.contentinfo a:hover{text-decoration:underline}
+.contentinfo p{margin:0 0 12px}
+.contentinfo .has-heading-2-xs-font-size{font-weight:700;font-size:1rem}
+.contentinfo__grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:40px;align-items:start;margin:0}
+.contentinfo__grid>*{min-width:0}
+.contentinfo .contentinfo__grid .wp-block-anchour-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:start}
+.contentinfo .contentinfo__grid .wp-block-anchour-columns>*{margin:0;padding:0}
+.nav-footer-navigation li{margin-bottom:8px}
+.contentinfo .border-t{border-top:1px solid rgba(247,245,239,.2);margin:32px 0}
+.contentinfo .border-t:first-child{display:none}
+.contentinfo__grid+.border-t~.contentinfo__grid{align-items:center}
+.contentinfo .nav-social-navigation a{text-decoration:none}
+.contentinfo__copyright{margin:0;justify-content:space-between;align-items:center;font-size:.85rem;opacity:.85}
+.contentinfo__copyright ul{margin:0}
+@media(max-width:860px){
+ .contentinfo__grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ .contentinfo .contentinfo__grid .wp-block-anchour-columns{grid-template-columns:1fr}
+}
+.contentinfo__grid+.contentinfo__grid{margin-top:32px;padding-top:28px;border-top:1px solid rgba(247,245,239,.2);align-items:center}
+.contentinfo__grid+.contentinfo__grid .footer-col{padding-top:0}
+
+/* Semua teks memakai DM Sans (ikon dikecualikan) */
+body,body *:not(i){font-family:"DM Sans",Arial,sans-serif!important}
